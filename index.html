@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+ </head>
+<body>
+<fieldset>
+
+    <legend id="leg">ENTER BIKE DETAILS</legend>
+    <div class="form-container">
+<form id="data form">
+
+    <!-- <label for="sno">sno</label>
+    <input type="" id="sno" required> -->
+
+
+    <label for="username">username</label>
+    <input type="text" id="username" required>
+
+    <label for="bikenumber">bikenumber</label>
+<input type="text" id="bikenumber" required>
+
+<label for="checkin">check in</label>
+<input type="date" id="checkin" required>
+
+<label for="checkout">check out</label>
+<input type="date" id="checkout" required>
+
+<button type="submit" id="submit">submit</button>
+    </form>
+    </div>
+</fieldset>
+
+<div id="tablehere">
+    <!-- <center>stored data</center> -->
+   <table>
+    <thead>
+        <tr>
+            <th>sno</th>
+            <th>username</th>
+            <th>bikenumber</th>
+            <th>check in</th>
+            <th>check out</th>
+        </tr>
+    </thead>
+    <tbody id="tablebody">
+<tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+    </tbody>
+   </table>
+</div>
+<script src="index.js"></script> 
+</body>
+</html>
